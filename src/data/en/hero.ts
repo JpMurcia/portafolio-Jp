@@ -7,12 +7,12 @@ export const hero: HeroContent = {
   headline: ['Software', 'Developer'],
   lead: 'I build the bridge between systems that were never meant to talk to each other: web applications, corporate ERPs, and plant-floor hardware.',
   subcopy:
-    'Systems Engineer from Universidad de la Amazonia. Since 2021 at Synergy Work, integrating in-house applications with Oracle Applications Cloud through APEX, REST, and SOAP, and modeling the reporting layer in Oracle Analytics.',
+    'Systems Engineer from Universidad de la Amazonia. Since 2022 at Synergy Work, integrating in-house applications with Oracle Applications Cloud through APEX, REST, and SOAP, and modeling the reporting layer in Oracle Analytics.',
   stats: [
     {
       label: 'Current role',
       value: 'Development Engineer',
-      detail: 'Synergy Work · 2021 — present',
+      detail: 'Synergy Work · 2022 — present',
     },
     { label: 'Experience', value: 'Since 2019' },
     { label: 'Core stack', value: ['Oracle APEX · PL/SQL', 'React · NestJS · .NET'] },

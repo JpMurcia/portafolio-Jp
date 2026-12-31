@@ -2,7 +2,7 @@ import type { TimelineEntry } from '../../types'
 
 export const experience: TimelineEntry[] = [
   {
-    period: '2021-07 — Actualidad',
+    period: '2022-07 — Actualidad',
     current: true,
     role: 'Ingeniero de Desarrollo',
     company: 'Synergy Work',

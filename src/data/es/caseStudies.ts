@@ -24,7 +24,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     metaStats: [
       { label: 'Rol', value: 'Ingeniero de Desarrollo' },
-      { label: 'Periodo', value: '2021 — hoy' },
+      { label: 'Periodo', value: '2022 — hoy' },
       { label: 'Stack', value: 'APEX · React · Express' },
       { label: 'Protocolos', value: 'Serial · Socket · REST · SOAP' },
     ],
