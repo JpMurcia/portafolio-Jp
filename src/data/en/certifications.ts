@@ -11,7 +11,6 @@ export const certifications: Certification[] = [
     issuer: 'Amazon Web Services',
     date: 'January 2022',
     credentialUrl: null,
-    featured: true,
   },
   {
     issuerInitials: 'SCR',
