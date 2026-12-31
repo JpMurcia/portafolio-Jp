@@ -35,6 +35,27 @@ function formatPeriod(period, lang, present) {
   return `${part(from)} – ${part(to)}`
 }
 
+/** Una línea por emisor para los cursos, para que el CV quepa en dos páginas. Las certificaciones van solas. */
+function groupCourses(certifications) {
+  const rows = []
+  const byIssuer = new Map()
+  for (const { title, issuer, date, featured } of certifications) {
+    const year = date.split(' ').at(-1)
+    const row = !featured && byIssuer.get(`${issuer} ${year}`)
+    if (row) {
+      row.title += `; ${title}`
+      // Meses distintos en la misma línea: se deja solo el año.
+      if (row.date !== date) row.date = year
+    }
+    else {
+      const next = { title, issuer, date }
+      rows.push(next)
+      if (!featured) byIssuer.set(`${issuer} ${year}`, next)
+    }
+  }
+  return rows
+}
+
 /** Datos del CV ya resueltos para un idioma: lo que ambas plantillas necesitan. */
 function buildModel(content, lang) {
   const { contact, hero, experience, degrees, certifications, skillCategories, cv } = content
@@ -61,9 +82,9 @@ function buildModel(content, lang) {
       role: job.role,
       company: job.company,
       period: formatPeriod(job.period, lang, cv.labels.present),
-      // En el CV, SyTix se cuenta una sola vez: la línea de cv.ts ya reúne rol y stack.
+      // En el CV, SyTix y el trabajo con IA se cuentan una sola vez: ya van en las líneas de cv.ts.
       bullets: job.current
-        ? [...job.bullets.filter((bullet) => !bullet.includes('SyTix')), ...cv.currentRoleExtra]
+        ? [...job.bullets.filter((bullet) => !/SyTix|Claude Code/.test(bullet)), ...cv.currentRoleExtra]
         : job.bullets,
     })),
     education: degrees.map((degree) => ({
@@ -82,7 +103,7 @@ function buildModel(content, lang) {
     aiTitle: cv.aiTitle,
     aiBullets: cv.aiBullets,
     projects: cv.projects,
-    certifications: certifications.map((c) => ({ title: c.title, issuer: c.issuer, date: c.date })),
+    certifications: groupCourses(certifications),
     heroSubtitle: hero.location,
   }
 }
@@ -94,7 +115,7 @@ const list = (items) => `<ul>${items.map((item) => `<li>${esc(item)}</li>`).join
 const harvardCss = `
   @page { size: Letter; margin: 0.6in 0.7in; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 10.4pt/1.28 "Times New Roman", "Liberation Serif", Georgia, serif; color: #000; }
+  body { margin: 0; font: 10.3pt/1.22 "Times New Roman", "Liberation Serif", Georgia, serif; color: #000; }
   a { color: inherit; text-decoration: none; }
   header { text-align: center; margin-bottom: 4pt; }
   h1 { margin: 0; font-size: 20pt; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; }
@@ -173,7 +194,7 @@ ${list(m.certifications.map((x) => `${x.title} — ${x.issuer}, ${x.date}`))}
 const atsCss = `
   @page { size: Letter; margin: 0.55in 0.7in; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 9.9pt/1.28 Arial, "Liberation Sans", Helvetica, sans-serif; color: #000; }
+  body { margin: 0; font: 9.8pt/1.22 Arial, "Liberation Sans", Helvetica, sans-serif; color: #000; }
   a { color: inherit; text-decoration: none; }
   h1 { margin: 0; font-size: 18pt; font-weight: 700; }
   .headline { margin: 1pt 0 4pt; font-size: 11pt; font-weight: 700; }
@@ -247,7 +268,7 @@ const visualCss = () => `
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
-  body { font: 8.9pt/1.38 "GeistCV", "Liberation Sans", Arial, sans-serif; color: #2b2b2b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font: 8.8pt/1.32 "GeistCV", "Liberation Sans", Arial, sans-serif; color: #2b2b2b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   a { color: inherit; text-decoration: none; }
   .bg { position: fixed; top: 0; left: 0; bottom: 0; width: 36%; background: #a7c9ee; z-index: 0; }
   .side { position: absolute; top: 0; left: 0; width: 36%; z-index: 1; }

@@ -1,16 +1,14 @@
 import type { Certification } from '../../types'
 
-// TODO(specs/04-task-roadmap.md Fase 0): todos los `credentialUrl` son
-// placeholders (`href="#"` en el prototipo). Reemplazar por las URLs reales
-// de verificación de LinkedIn Learning / Platzi / AWS / SCRUMstudy / UBA
-// IALAB antes de dar la sección de Certifications por terminada.
+// Las URL de verificación salen del perfil de LinkedIn. TODO: faltan las de las
+// entradas con `credentialUrl: null`.
 export const certifications: Certification[] = [
   {
     issuerInitials: 'ORA',
     title: 'Oracle AI Database Certified Foundations Associate',
     issuer: 'Oracle',
     date: 'December 2026',
-    credentialUrl: null,
+    credentialUrl: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=70F40D23E142C45BF698A46489A0D07092797E03CEF4A821387709C75861CA57',
     featured: true,
   },
   {
@@ -18,7 +16,21 @@ export const certifications: Certification[] = [
     title: 'Claude Code 101',
     issuer: 'Anthropic',
     date: 'September 2026',
-    credentialUrl: null,
+    credentialUrl: 'https://verify.skilljar.com/c/7fpcift9x2xg',
+  },
+  {
+    issuerInitials: 'ANT',
+    title: 'Claude 101',
+    issuer: 'Anthropic',
+    date: 'September 2026',
+    credentialUrl: 'https://verify.skilljar.com/c/fxkjkm9w9tiq',
+  },
+  {
+    issuerInitials: 'ANT',
+    title: 'AI Capabilities and Limitations',
+    issuer: 'Anthropic',
+    date: 'September 2026',
+    credentialUrl: 'https://verify.skilljar.com/c/2wnfymaxybxt',
   },
   {
     issuerInitials: 'AWS',
@@ -47,21 +59,21 @@ export const certifications: Certification[] = [
     title: 'NestJS: Persistencia de Datos con TypeORM',
     issuer: 'Platzi',
     date: 'June 2022',
-    credentialUrl: null,
+    credentialUrl: 'https://platzi.com/p/jp-murcia/curso/2282-nestjs-typeorm/diploma/detalle/',
   },
   {
     issuerInitials: 'PLZ',
     title: 'Curso Profesional de Git y GitHub',
     issuer: 'Platzi',
     date: 'May 2022',
-    credentialUrl: null,
+    credentialUrl: 'https://platzi.com/p/jp-murcia/curso/1557-course/diploma/detalle/',
   },
   {
     issuerInitials: 'PLZ',
     title: 'Fundamentos de Ingeniería de Software',
     issuer: 'Platzi',
     date: 'May 2022',
-    credentialUrl: null,
+    credentialUrl: 'https://platzi.com/p/jp-murcia/curso/1098-ingenieria/diploma/detalle/',
   },
   {
     issuerInitials: 'IN',

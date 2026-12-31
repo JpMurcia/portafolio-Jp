@@ -2,6 +2,16 @@ import type { OtherProject } from '../../types'
 
 export const otherProjects: OtherProject[] = [
   {
+    title: 'Prestly',
+    subtitle: 'React · React Native · TypeScript · Supabase',
+    description: 'Plataforma web y móvil para gestionar microcréditos.',
+  },
+  {
+    title: 'SpotBook',
+    subtitle: 'NestJS · Next.js · React Native · PostgreSQL',
+    description: 'Plataforma de reserva de canchas deportivas para jugadores y propietarios.',
+  },
+  {
     title: 'Cacao Adventure',
     subtitle: 'Videojuego didáctico · Unity · C# · SQLite',
     description:

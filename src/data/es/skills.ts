@@ -49,4 +49,15 @@ export const skillCategories: SkillCategory[] = [
       { id: 'scrum', label: 'Scrum' },
     ],
   },
+  {
+    title: 'Desarrollo con IA',
+    skills: [
+      { id: 'claude', label: 'Claude Code' },
+      { id: 'speckit', label: 'Spec Kit' },
+      { id: 'sdd', label: 'Desarrollo guiado por especificaciones' },
+      { id: 'claudemd', label: 'CLAUDE.md' },
+      { id: 'agents', label: 'Skills y agentes' },
+      { id: 'archify', label: 'Archify' },
+    ],
+  },
 ]

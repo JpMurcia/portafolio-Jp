@@ -7,7 +7,7 @@ export const hero: HeroContent = {
   headline: ['Desarrollador', 'de Software'],
   lead: 'Construyo el puente entre sistemas que no fueron hechos para hablarse: aplicaciones web, ERP corporativos y hardware de planta.',
   subcopy:
-    'Ingeniero de Sistemas de la Universidad de la Amazonia. Desde 2022 en Synergy Work integrando aplicaciones propias con Oracle Applications Cloud mediante APEX, REST y SOAP, y modelando la capa de reportes en Oracle Analytics.',
+    'Ingeniero de Sistemas de la Universidad de la Amazonia. Desde 2022 en Synergy Work integrando aplicaciones propias con Oracle Applications Cloud mediante APEX, REST y SOAP, y modelando la capa de reportes en Oracle Analytics. Hoy desarrollo con Claude Code y Spec Kit.',
   stats: [
     {
       label: 'Rol actual',

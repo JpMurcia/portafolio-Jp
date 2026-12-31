@@ -6,25 +6,20 @@ import type { CvContent } from '../../types'
 export const cv: CvContent = {
   headline: 'Desarrollador de Software · Ingeniero de Sistemas',
   summary:
-    'Ingeniero de Sistemas con experiencia desde 2019 en aplicaciones web y móviles, integración con ERP corporativos (Oracle Applications Cloud) mediante Oracle APEX, API REST y SOAP, y reportes en Oracle Analytics. Trabajo ambos extremos del stack: interfaces en React e Ionic, backends en NestJS y .NET, y la capa de datos en Oracle (PL/SQL) y PostgreSQL. Integro Claude Code en mi flujo de desarrollo con especificaciones previas, planes de tareas verificables y revisión humana de cada cambio.',
+    'Ingeniero de Sistemas con experiencia desde 2019 en aplicaciones web y móviles, integración con ERP corporativos (Oracle Applications Cloud) mediante Oracle APEX, API REST y SOAP, y reportes en Oracle Analytics. Trabajo ambos extremos del stack: interfaces en React e Ionic, backends en NestJS y .NET, y la capa de datos en Oracle (PL/SQL) y PostgreSQL. Integro Claude Code y Spec Kit en mi flujo de desarrollo con especificaciones previas, planes de tareas verificables y revisión humana de cada cambio.',
   currentRoleExtra: [
     'Desarrollador, dentro del equipo, y administrador de SyTix, sistema interno de tickets y SLA con Flask, React y PostgreSQL; en ocasiones, Resolutor de tickets.',
-    'Desarrollo asistido por IA con Claude Code: especificaciones, planes de tareas y verificación (tsc, lint y build) antes de publicar.',
+    'Desarrollo asistido por IA con Claude Code y Spec Kit: especificaciones, criterios de aceptación, planes de tareas y verificación (tsc, lint y build) antes de publicar.',
   ],
   aiTitle: 'Desarrollo asistido por IA',
   aiBullets: [
     'Claude Code como asistente de desarrollo: yo especifico, planifico, dirijo y reviso; la IA implementa tarea por tarea con un commit por cambio.',
-    'Desarrollo guiado por especificaciones: visión, sistema de diseño, arquitectura y hoja de ruta por escrito antes de programar.',
-    'Reglas del proyecto en CLAUDE.md, más skills y agentes, para mantener consistencia (i18n, rutas, confidencialidad).',
-    'Diagramas de arquitectura y flujos interactivos generados con la skill archify.',
+    'Especificaciones antes de programar, reglas en CLAUDE.md, skills y agentes, y diagramas interactivos con archify.',
   ],
-  extraSkillGroups: [
-    {
-      title: 'Desarrollo asistido por IA',
-      items: ['Claude Code', 'Desarrollo guiado por especificaciones', 'CLAUDE.md', 'Skills y agentes', 'Archify (diagramas)'],
-    },
-  ],
+  extraSkillGroups: [],
   projects: [
+    { name: 'Prestly', detail: 'Plataforma web y móvil para gestionar microcréditos. React, React Native, TypeScript, Supabase.' },
+    { name: 'SpotBook', detail: 'Plataforma de reserva de canchas deportivas para jugadores y propietarios. NestJS, Next.js, React Native, PostgreSQL.' },
     {
       name: 'Portafolio profesional',
       detail:

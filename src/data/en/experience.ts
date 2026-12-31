@@ -8,6 +8,8 @@ export const experience: TimelineEntry[] = [
     company: 'Synergy Work',
     bullets: [
       'Team development of SyTix, an internal ticketing and SLA system, with Flask, React, and PostgreSQL.',
+      'Team development of a plant maintenance application in Oracle APEX, integrated with Oracle Fusion Cloud.',
+      'Spec-driven development with Claude Code and Spec Kit.',
       'Built the InfoMetal web application with JavaScript and React.',
       'Integrated InfoMetal with the Oracle Applications Cloud ERP.',
       'Connected to hardware via COM serial port, with socket communication and Express relaying data to the web application.',

@@ -7,7 +7,7 @@ export const hero: HeroContent = {
   headline: ['Software', 'Developer'],
   lead: 'I build the bridge between systems that were never meant to talk to each other: web applications, corporate ERPs, and plant-floor hardware.',
   subcopy:
-    'Systems Engineer from Universidad de la Amazonia. Since 2022 at Synergy Work, integrating in-house applications with Oracle Applications Cloud through APEX, REST, and SOAP, and modeling the reporting layer in Oracle Analytics.',
+    'Systems Engineer from Universidad de la Amazonia. Since 2022 at Synergy Work, integrating in-house applications with Oracle Applications Cloud through APEX, REST, and SOAP, and modeling the reporting layer in Oracle Analytics. Today I build with Claude Code and Spec Kit.',
   stats: [
     {
       label: 'Current role',

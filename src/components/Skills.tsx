@@ -1,10 +1,10 @@
-import { Code2, Database, Layers, Plug } from 'lucide-react'
+import { Code2, Database, Layers, Plug, Sparkles } from 'lucide-react'
 import { useSkillsHighlight } from '../context/useSkillsHighlight'
 import { useContent } from '../context/useContent'
 import { SectionHeader } from './ui/SectionHeader'
 
 /** Mismo orden que skillCategories en data/{es,en}/skills.ts. */
-const categoryIcons = [Code2, Database, Layers, Plug]
+const categoryIcons = [Code2, Database, Layers, Plug, Sparkles]
 
 export function Skills() {
   // El chip solo dispara el estado — quien se atenúa es CaseStudyCard en
@@ -17,7 +17,7 @@ export function Skills() {
       <SectionHeader eyebrow={uiSkills.eyebrow} heading={uiSkills.heading} aside={uiSkills.hint} />
 
       <div
-        className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4"
+        className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4"
         onMouseLeave={() => setHoveredSkill(null)}
       >
         {skillCategories.map((category, i) => {

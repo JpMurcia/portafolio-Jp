@@ -21,7 +21,7 @@ export function OtherProjectsList() {
                   {project.link.label}
                 </a>
               ) : (
-                <span className="chip text-mute-700">{project.status}</span>
+                project.status && <span className="chip text-mute-700">{project.status}</span>
               )}
             </div>
           </div>
