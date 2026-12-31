@@ -12,6 +12,7 @@ import { Projects } from './components/Projects'
 import { ScrollProgressBar } from './components/ScrollProgressBar'
 import { Skills } from './components/Skills'
 import { TechNotes } from './components/TechNotes'
+import { BackToTop } from './components/ui/BackToTop'
 import { SkillsHighlightProvider } from './context/SkillsHighlightContext'
 import { LanguageProvider } from './context/LanguageContext'
 import { ThemeProvider } from './context/ThemeContext'
@@ -51,6 +52,7 @@ function Shell() {
       </main>
 
       <Footer />
+      <BackToTop />
     </>
   )
 }

@@ -16,7 +16,7 @@
 - **Profundidad por superficie, no por color plano:** tarjetas con borde fino, radio y una sombra
   suave; un fondo ambiental discreto (brillo de acento + rejilla que se desvanece).
 - **Mono para metadatos.** Etiquetas, chips, periodos y rótulos en Geist Mono; contenido en Geist.
-- **Movimiento mínimo y respetuoso:** solo la entrada del hero y transiciones de color/elevación,
+- **Movimiento mínimo y respetuoso:** la entrada del hero, la entrada al hacer scroll (`.reveal`, solo CSS) y transiciones de color/elevación,
   siempre bajo `prefers-reduced-motion`.
 
 ## 2. Tokens (en `@theme` y `[data-theme='dark']`)
@@ -70,6 +70,7 @@ Definidas con `@utility` en `index.css`:
 |---|---|
 | `card` | Superficie principal: `surface`, borde `divider`, `radius-card`, `shadow-card`. |
 | `tile` | Panel interior dentro de una card: `surface-2`, borde, `radius-tile`, sin sombra. |
+| `card-hover` | Resalte de borde y sombra al pasar el cursor, sin desplazamiento. |
 | `chip` | Etiqueta de tecnología: mono 12 px, borde, radio 8 px. |
 | `eyebrow` | Rótulo de sección en acento (ver §3). |
 
@@ -101,7 +102,9 @@ intensidad se controla con `--glow-strength` (9 % claro, 17 % oscuro).
 - **Paleta de comandos (⌘K / Ctrl+K):** secciones, tema, idioma, descarga de CV y enlaces. El
   diálogo se monta solo al abrir (`CommandPalette` → `PaletteDialog`), así su estado nace limpio.
   Teclado: ↑↓ navegan, Enter ejecuta, Esc cierra. ARIA: `dialog`, `combobox`, `listbox`/`option`.
-- **Casos de estudio:** `card` con cabecera en degradado, stats como `tile`, decisiones como
+- **Volver arriba:** `ui/BackToTop`, botón fijo que aparece tras bajar una pantalla.
+- **Imagen al compartir:** `public/og-image.png` (1200×630), referenciada en `index.html`.
+- **Casos de estudio:** plegados por defecto (se ven cabecera y cifras; "Ver detalle" monta el resto y sus diagramas). `card` con cabecera en degradado, stats como `tile`, decisiones como
   tarjetas de tres campos (decisión / alternativa descartada / por qué) en lugar de una tabla,
   acordeón `<details>` para la implementación. El resaltado cruzado skills ↔ casos se mantiene.
 - **Producto destacado (SyTix):** `FeaturedProduct`. Rol, flujos, stack, highlights y enlace son

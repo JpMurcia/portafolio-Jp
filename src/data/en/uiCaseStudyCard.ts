@@ -6,5 +6,7 @@ export const uiCaseStudyCard = {
   implementationLabel: 'Implementation detail',
   implementationNote: 'Illustrative snippets with fictional names and data.',
   resultLabel: 'Outcome',
+  showDetail: 'View details',
+  hideDetail: 'Hide details',
   learningsLabel: 'What I learned',
 }

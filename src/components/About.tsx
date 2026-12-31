@@ -22,7 +22,7 @@ export function About() {
 
           <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(210px,1fr))] gap-4">
             {about.principles.map((principle, i) => (
-              <div key={principle.title} className="card p-5">
+              <div key={principle.title} className="reveal card card-hover p-5">
                 <div className="mb-3 font-mono text-[11px] text-accent">{String(i + 1).padStart(2, '0')}</div>
                 <div className="mb-2 text-[15px] leading-[1.3] font-semibold">{principle.title}</div>
                 <div className="text-[13px] leading-[1.6] text-mute-700">{principle.body}</div>

@@ -8,6 +8,7 @@ export const uiNav = {
     { href: '#formacion', label: 'Education' },
     { href: '#contacto', label: 'Contact' },
   ],
+  backToTopLabel: 'Back to top',
   themeToggleLabel: 'Toggle theme',
   languageToggleLabel: 'Switch language',
   menuToggleLabel: 'Menu',
