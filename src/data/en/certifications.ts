@@ -6,6 +6,21 @@ import type { Certification } from '../../types'
 // IALAB antes de dar la sección de Certifications por terminada.
 export const certifications: Certification[] = [
   {
+    issuerInitials: 'ORA',
+    title: 'Oracle AI Database Certified Foundations Associate',
+    issuer: 'Oracle',
+    date: 'December 2026',
+    credentialUrl: null,
+    featured: true,
+  },
+  {
+    issuerInitials: 'ANT',
+    title: 'Claude Code 101',
+    issuer: 'Anthropic',
+    date: 'September 2026',
+    credentialUrl: null,
+  },
+  {
     issuerInitials: 'AWS',
     title: 'AWS Cloud Practitioner Essentials (Second Edition)',
     issuer: 'Amazon Web Services',
