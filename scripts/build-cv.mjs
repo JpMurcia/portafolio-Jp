@@ -61,7 +61,10 @@ function buildModel(content, lang) {
       role: job.role,
       company: job.company,
       period: formatPeriod(job.period, lang, cv.labels.present),
-      bullets: job.current ? [...job.bullets, ...cv.currentRoleExtra] : job.bullets,
+      // En el CV, SyTix se cuenta una sola vez: la línea de cv.ts ya reúne rol y stack.
+      bullets: job.current
+        ? [...job.bullets.filter((bullet) => !bullet.includes('SyTix')), ...cv.currentRoleExtra]
+        : job.bullets,
     })),
     education: degrees.map((degree) => ({
       title: degree.title,

@@ -8,7 +8,7 @@ export const cv: CvContent = {
   summary:
     'Systems Engineer with experience since 2019 in web and mobile applications, integration with corporate ERPs (Oracle Applications Cloud) through Oracle APEX, REST APIs and SOAP, and reporting in Oracle Analytics. I work both ends of the stack: React and Ionic interfaces, NestJS and .NET backends, and the data layer in Oracle (PL/SQL) and PostgreSQL. I use Claude Code in my development workflow, with up-front specifications, verifiable task plans and human review of every change.',
   currentRoleExtra: [
-    "Administrator of SyTix, the company's internal ticketing system with SLAs, and ticket resolver when needed.",
+    'Developer on the team and system administrator of SyTix, an internal ticketing and SLA system built with Flask, React, and PostgreSQL; at times, ticket Resolver.',
     'AI-assisted development with Claude Code: specifications, task plans and verification (tsc, lint and build) before publishing.',
   ],
   aiTitle: 'AI-assisted development',

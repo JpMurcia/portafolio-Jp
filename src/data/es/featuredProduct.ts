@@ -13,7 +13,7 @@ export const featuredProduct: FeaturedProduct = {
   status: 'Acceso privado',
   summary:
     'Sistema interno de tickets y gestión de tareas del equipo de consultoría de Synergy Work, en el que he trabajado. Organiza el trabajo desde el cliente hasta la subtarea, vigila los tiempos de atención con SLA que respetan la disponibilidad real del equipo y deja un historial auditable de cada caso. Descripción general del funcionamiento, sin datos operativos.',
-  role: 'Administrador del sistema y, en ocasiones, Resolutor de tickets.',
+  role: 'Desarrollador, dentro del equipo, y administrador del sistema; en ocasiones, Resolutor de tickets.',
   flows: [
     {
       title: 'Proceso del ticket',

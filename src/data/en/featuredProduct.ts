@@ -13,7 +13,7 @@ export const featuredProduct: FeaturedProduct = {
   status: 'Private access',
   summary:
     "Internal ticketing and task-management system for Synergy Work's consulting team, which I've worked on. It organizes work from the client down to the subtask, tracks response times with SLAs that respect the team's real availability, and leaves an auditable history of every case. A general overview of how it works, with no operational data.",
-  role: 'System administrator and, at times, ticket Resolver.',
+  role: 'Developer on the team and system administrator; at times, ticket Resolver.',
   flows: [
     {
       title: 'Ticket process',
